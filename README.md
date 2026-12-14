@@ -1,22 +1,27 @@
-# Gading Aditya Perdana
+<p>
+<a href="https://gadingap.com/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/gading-mobile.png">
+    <img src="assets/gading.png" width="100%" alt="Gading Aditya Perdana — Computer vision researcher and engineer. Visit my portfolio at gadingap.com.">
+  </picture>
+</a>
+</p>
 
-I train vision models and ship them in Apple-platform apps. Computer Science at Binus University (graduating Feb 2027) and Apple Developer Academy, Cohort 9.
+I study efficient vision models and build on-device AI tools for health and accessibility. I’m a computer science student at BINUS University and part of Cohort 9 at the Apple Developer Academy.
 
-**Now:** first-author paper on compact vision transformers, under review at CVPR 2027. Trained on ImageNet-1K on one RTX 5090.
+[Portfolio](https://gadingap.com/) · [CV](https://gadingap.com/Gading_CV_Academic.pdf) · [Scholar](https://scholar.google.com/citations?user=hwbWuI0AAAAJ) · [LinkedIn](https://www.linkedin.com/in/gadingadityaperdana/)
 
-### Selected work
+## Selected work
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Priors](https://github.com/cujoramirez/Priors) | Bayesian adaptive-design model ported from Python to pure Swift, shipped as a SpriteKit game. 165 Python and 57 Swift tests. | Swift, SpriteKit, Core ML, Python |
-| DALX (private) | On-device chest X-ray measurement for Apple Silicon. Returns a reason code instead of a number when the image can't support one. Invited demo at the Garuda Spark Innovation Hub launch. | Python, PyTorch, MLX, FastAPI, SwiftUI |
-| dari. (private) | Sidewalk-accessibility mapping for wheelchair users in Jakarta. I own MAVRAX, the iPhone capture and perception pipeline. Covered by detikINET, kumparanTEKNO and Liputan6. | Swift, ARKit, Python, PyTorch |
-| [CALM](https://github.com/cujoramirez/CALM) | Calibrated ensemble distillation on CIFAR-10. Published at ICCSCI 2025. | PyTorch |
+**[dari. & MAVRAX](https://gadingap.com/#project-dari)** · Swift, ARKit, PyTorch<br>I built MAVRAX to measure sidewalk width, curb height and ramp slope from iPhone captures. Our team uses those measurements to map wheelchair routes in Jakarta.
 
-### Publications
+**[DALX](https://gadingap.com/#project-dalx)** · PyTorch, MLX, SwiftUI<br>I led the machine learning work on a Mac app that measures chest X-rays on device. When an image is too poor to measure reliably, DALX explains why.
 
-Five peer-reviewed papers, four as first author: [Google Scholar](https://scholar.google.com/citations?user=hwbWuI0AAAAJ)
+**[Priors](https://github.com/cujoramirez/Priors)** · Python, Swift, SpriteKit<br>I ported a Bayesian model from Python to Swift for a game that infers a hidden trait from a player’s decisions. I used 165 Python tests and 57 Swift tests to check the port.
 
-### Contact
+## Research
 
-[gadingap.com](https://gadingap.com) · [LinkedIn](https://www.linkedin.com/in/gadingadityaperdana/)
+[Five peer-reviewed papers](https://gadingap.com/#papers), four as first author. My current work asks which parts of a compact vision transformer improve accuracy enough to justify their cost.
+
+- **[CALM](https://github.com/cujoramirez/CALM)** — How well does a smaller model’s confidence match its accuracy after it learns from an ensemble? [Read the paper](https://doi.org/10.1016/j.procs.2025.09.034)
+- **[Bone fracture detection](https://doi.org/10.1109/ISRITI68345.2025.11393291)** — I compared two ways to combine image features in Faster R-CNN on an imbalanced set of X-rays.
