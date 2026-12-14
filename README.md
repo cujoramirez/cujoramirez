@@ -9,15 +9,51 @@
 
 I study efficient vision models and build on-device AI tools for health and accessibility. I’m a computer science student at BINUS University and part of Cohort 9 at the Apple Developer Academy.
 
-[Portfolio](https://gadingap.com/) · [CV](https://gadingap.com/Gading_CV_Academic.pdf) · [Scholar](https://scholar.google.com/citations?user=hwbWuI0AAAAJ) · [LinkedIn](https://www.linkedin.com/in/gadingadityaperdana/)
+<p>
+<a href="https://gadingap.com/"><img src="assets/stack/portfolio.svg" alt="Portfolio" height="34"></a>
+<a href="https://www.linkedin.com/in/gadingadityaperdana/"><img src="assets/stack/linkedin.svg" alt="LinkedIn" height="34"></a>
+<a href="https://scholar.google.com/citations?user=hwbWuI0AAAAJ"><img src="assets/stack/scholar.svg" alt="Scholar" height="34"></a>
+<a href="https://gadingap.com/Gading_CV_Academic.pdf"><img src="assets/stack/cv.svg" alt="CV" height="34"></a>
+</p>
+
+## Tech stack
+
+<p>
+<strong>Machine learning</strong><br>
+<img src="assets/stack/python.svg" alt="Python" height="34">
+<img src="assets/stack/pytorch.svg" alt="PyTorch" height="34">
+<img src="assets/stack/jupyter.svg" alt="Jupyter" height="34">
+<img src="assets/stack/mlx.svg" alt="MLX" height="34">
+<img src="assets/stack/fastapi.svg" alt="FastAPI" height="34">
+</p>
+
+<p>
+<strong>Apple platforms</strong><br>
+<img src="assets/stack/swift.svg" alt="Swift" height="34">
+<img src="assets/stack/swiftui.svg" alt="SwiftUI" height="34">
+<img src="assets/stack/arkit.svg" alt="ARKit" height="34">
+<img src="assets/stack/core-ml.svg" alt="Core ML" height="34">
+<img src="assets/stack/xcode.svg" alt="Xcode" height="34">
+</p>
+
+<p>
+<strong>Web &amp; graphics</strong><br>
+<img src="assets/stack/typescript.svg" alt="TypeScript" height="34">
+<img src="assets/stack/preact.svg" alt="Preact" height="34">
+<img src="assets/stack/webgpu.svg" alt="WebGPU" height="34">
+<img src="assets/stack/vite.svg" alt="Vite" height="34">
+<img src="assets/stack/vercel.svg" alt="Vercel" height="34">
+</p>
 
 ## Selected work
 
-**[dari. & MAVRAX](https://gadingap.com/#project-dari)** · Swift, ARKit, PyTorch<br>I built MAVRAX to measure sidewalk width, curb height and ramp slope from iPhone captures. Our team uses those measurements to map wheelchair routes in Jakarta.
+**[dari. & MAVRAX](https://gadingap.com/#project-dari)**<br>I built MAVRAX to measure sidewalk width, curb height and ramp slope from iPhone captures. Our team uses those measurements to map wheelchair routes in Jakarta.
 
-**[DALX](https://gadingap.com/#project-dalx)** · PyTorch, MLX, SwiftUI<br>I led the machine learning work on a Mac app that measures chest X-rays on device. When an image is too poor to measure reliably, DALX explains why.
+**[DALX](https://gadingap.com/#project-dalx)**<br>I led the machine learning work on a Mac app that measures chest X-rays on device. When an image is too poor to measure reliably, DALX explains why.
 
-**[Priors](https://github.com/cujoramirez/Priors)** · Python, Swift, SpriteKit<br>I ported a Bayesian model from Python to Swift for a game that infers a hidden trait from a player’s decisions. I used 165 Python tests and 57 Swift tests to check the port.
+**[Priors](https://github.com/cujoramirez/Priors)**<br>I ported a Bayesian model from Python to Swift for a game that infers a hidden trait from a player’s decisions. I used 165 Python tests and 57 Swift tests to check the port.
+
+[More projects on my portfolio](https://gadingap.com/#projects) · [All public repositories](https://github.com/cujoramirez?tab=repositories)
 
 ## Research
 
@@ -25,3 +61,5 @@ I study efficient vision models and build on-device AI tools for health and acce
 
 - **[CALM](https://github.com/cujoramirez/CALM)** — How well does a smaller model’s confidence match its accuracy after it learns from an ensemble? [Read the paper](https://doi.org/10.1016/j.procs.2025.09.034)
 - **[Bone fracture detection](https://doi.org/10.1109/ISRITI68345.2025.11393291)** — I compared two ways to combine image features in Faster R-CNN on an imbalanced set of X-rays.
+
+<!-- Brand marks from https://simpleicons.org/ (CC0). Custom line icons for the remaining labels. -->
