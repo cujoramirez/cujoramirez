@@ -10,10 +10,10 @@
 I study efficient vision models and build on-device AI tools for health and accessibility. I’m a computer science student at BINUS University and part of Cohort 9 at the Apple Developer Academy.
 
 <p>
-<a href="https://gadingap.com/"><img src="assets/stack/portfolio.svg" alt="Portfolio" height="34"></a>
-<a href="https://www.linkedin.com/in/gadingadityaperdana/"><img src="assets/stack/linkedin.svg" alt="LinkedIn" height="34"></a>
+<a href="https://gadingap.com/"><img src="assets/stack/link-portfolio.svg" alt="Portfolio" height="34"></a>
+<a href="https://www.linkedin.com/in/gadingadityaperdana/"><img src="assets/stack/link-linkedin.svg" alt="LinkedIn" height="34"></a>
 <a href="https://scholar.google.com/citations?user=hwbWuI0AAAAJ"><img src="assets/stack/scholar.svg" alt="Scholar" height="34"></a>
-<a href="https://gadingap.com/Gading_CV_Academic.pdf"><img src="assets/stack/cv.svg" alt="CV" height="34"></a>
+<a href="https://gadingap.com/Gading_CV_Academic.pdf"><img src="assets/stack/link-cv.svg" alt="CV" height="34"></a>
 </p>
 
 ## Tech stack
