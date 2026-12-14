@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="352" height="570" viewBox="0 0 352 570" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity · 365 days through 14 Dec 2026</title>
-<desc id="desc">Contributions 1,670, Active days 191, Current streak 2, Best streak 15. Streaks in days. Public source by bytes: Jupyter Notebook 71.0%, Python 17.5%, HTML 6.3%, Swift 2.8%, TypeScript 1.1%, TeX 1.1%, Other 0.2%.</desc>
+<desc id="desc">Contributions 1,671, Active days 191, Current streak 2, Best streak 15. Streaks in days. Combined language shares by bytes: HTML 28%, TeX 25%, Python 25%, JavaScript 8%, TypeScript 8%, Swift 3%, Other 3%.</desc>
 <defs>
 <radialGradient id="bg" cx="0%" cy="0%" r="115%"><stop stop-color="#162c4b"/><stop offset="1" stop-color="#090f19"/></radialGradient>
 <linearGradient id="bars" x2="0" y2="1"><stop stop-color="#68ecfa"/><stop offset="1" stop-color="#3163d8"/></linearGradient>
@@ -10,7 +10,7 @@
 <rect x="1" y="1" width="350" height="568" rx="22" fill="url(#dots)"/>
 <text x="20" y="39" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#edf4ff">GitHub · 365 days</text>
 <text x="332" y="38" font-family="monospace" font-size="13" font-weight="500" text-anchor="end" fill="#b4c5df">14 Dec 2026</text>
-<text x="20" y="82" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#edf4ff">1,670</text>
+<text x="20" y="82" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#edf4ff">1,671</text>
 <text x="20" y="102" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#b4c5df">Contributions</text>
 <text x="182" y="82" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#edf4ff">191</text>
 <text x="182" y="102" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#b4c5df">Active days</text>
@@ -71,38 +71,38 @@
 <rect x="308" y="187.88235294117646" width="4" height="44.11764705882353" rx="2" fill="url(#bars)"/>
 <rect x="314" y="228.11764705882354" width="4" height="3.8823529411764706" rx="2" fill="url(#bars)"/>
 <rect x="320" y="222.11764705882354" width="4" height="9.882352941176471" rx="2" fill="url(#bars)"/>
-<rect x="326" y="220.35294117647058" width="4" height="11.647058823529411" rx="2" fill="url(#bars)"/>
+<rect x="326" y="220" width="4" height="12" rx="2" fill="url(#bars)"/>
 <text x="20" y="255" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start" fill="#b4c5df">Weekly contributions</text>
 <text x="332" y="255" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="end" fill="#b4c5df">52 weeks</text>
 <rect x="20" y="276" width="312" height="1" rx="0" fill="#30405a"/>
 <text x="20" y="309" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#edf4ff">Most used languages</text>
-<rect x="20" y="329" width="221.4597828690913" height="10" rx="0" fill="#65e6f7"/>
+<rect x="20" y="329" width="87.36000000000001" height="10" rx="0" fill="#65e6f7"/>
 <rect x="20" y="357" width="10" height="10" rx="3" fill="#65e6f7"/>
-<text x="40" y="367" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">Jupyter Notebook</text>
-<text x="332" y="367" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">71.0%</text>
-<rect x="241.4597828690913" y="329" width="54.559781957706534" height="10" rx="0" fill="#4e9cff"/>
+<text x="40" y="367" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">HTML</text>
+<text x="332" y="367" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">28%</text>
+<rect x="107.36000000000001" y="329" width="78" height="10" rx="0" fill="#4e9cff"/>
 <rect x="20" y="383" width="10" height="10" rx="3" fill="#4e9cff"/>
-<text x="40" y="393" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">Python</text>
-<text x="332" y="393" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">17.5%</text>
-<rect x="296.0195648267978" y="329" width="19.80307611885499" height="10" rx="0" fill="#a69aff"/>
+<text x="40" y="393" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">TeX</text>
+<text x="332" y="393" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">25%</text>
+<rect x="185.36" y="329" width="78" height="10" rx="0" fill="#a69aff"/>
 <rect x="20" y="409" width="10" height="10" rx="3" fill="#a69aff"/>
-<text x="40" y="419" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">HTML</text>
-<text x="332" y="419" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">6.3%</text>
-<rect x="315.8226409456528" y="329" width="8.837763097249962" height="10" rx="0" fill="#f9aa82"/>
+<text x="40" y="419" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">Python</text>
+<text x="332" y="419" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">25%</text>
+<rect x="263.36" y="329" width="24.96" height="10" rx="0" fill="#f9aa82"/>
 <rect x="20" y="435" width="10" height="10" rx="3" fill="#f9aa82"/>
-<text x="40" y="445" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">Swift</text>
-<text x="332" y="445" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">2.8%</text>
-<rect x="324.66040404290277" y="329" width="3.3541481677260427" height="10" rx="0" fill="#67dfb7"/>
+<text x="40" y="445" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">JavaScript</text>
+<text x="332" y="445" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">8%</text>
+<rect x="288.32" y="329" width="24.96" height="10" rx="0" fill="#67dfb7"/>
 <rect x="20" y="461" width="10" height="10" rx="3" fill="#67dfb7"/>
 <text x="40" y="471" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">TypeScript</text>
-<text x="332" y="471" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">1.1%</text>
-<rect x="328.01455221062884" y="329" width="3.345401803500238" height="10" rx="0" fill="#ed93ca"/>
+<text x="332" y="471" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">8%</text>
+<rect x="313.28" y="329" width="9.36" height="10" rx="0" fill="#ed93ca"/>
 <rect x="20" y="487" width="10" height="10" rx="3" fill="#ed93ca"/>
-<text x="40" y="497" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">TeX</text>
-<text x="332" y="497" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">1.1%</text>
-<rect x="331.3599540141291" y="329" width="0.6400459858709322" height="10" rx="0" fill="#93a6c3"/>
+<text x="40" y="497" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">Swift</text>
+<text x="332" y="497" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">3%</text>
+<rect x="322.64" y="329" width="9.36" height="10" rx="0" fill="#93a6c3"/>
 <rect x="20" y="513" width="10" height="10" rx="3" fill="#93a6c3"/>
 <text x="40" y="523" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#edf4ff">Other</text>
-<text x="332" y="523" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">0.2%</text>
-<text x="20" y="549" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start" fill="#b4c5df">Public repositories · by file size</text>
+<text x="332" y="523" font-family="monospace" font-size="14" font-weight="500" text-anchor="end" fill="#edf4ff">3%</text>
+<text x="20" y="549" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start" fill="#b4c5df">Public + private · by size · Dec 2026</text>
 </svg>
