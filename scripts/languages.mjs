@@ -29,7 +29,7 @@ do {
     privateAccess ||= isPrivate
     assert.equal(languages.totalSize,languages.edges.reduce((t,e)=>t+e.size,0))
     for (const {node,size} of languages.edges) {
-      if (node.name !== 'Jupyter Notebook') totals.set(node.name,(totals.get(node.name)||0)+size)
+      totals.set(node.name,(totals.get(node.name)||0)+size)
     }
   }
   cursor = pageInfo.hasNextPage && pageInfo.endCursor

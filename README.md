@@ -55,7 +55,7 @@ I study efficient vision models and build on-device AI tools for health and acce
 
 I use GitHub’s contribution calendar for the past 365 days. A streak counts consecutive days with contributions. Today stays open until the day ends. Each bar represents one week, with the latest week on the right.
 
-I calculate language shares locally across my public and private repositories, excluding forks and Jupyter notebooks. Only rounded percentages appear here. I group small shares under Other. The activity chart refreshes daily, and the language chart shows the month of its latest update. [View the calculation](scripts/languages.mjs).
+I calculate language shares locally across my public and private repositories, excluding forks. Jupyter notebooks count toward file size, including saved outputs. Only rounded percentages appear here. I group small shares under Other. The activity chart refreshes daily, and the language chart shows the month of its latest update. [View the calculation](scripts/languages.mjs).
 
 </details>
 

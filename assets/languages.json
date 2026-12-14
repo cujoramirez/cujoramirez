@@ -2,32 +2,32 @@
   "month": "2026-12",
   "languages": [
     [
-      "HTML",
+      "Jupyter Notebook",
       28
     ],
     [
+      "HTML",
+      20
+    ],
+    [
       "TeX",
-      25
+      18
     ],
     [
       "Python",
-      25
+      18
     ],
     [
       "JavaScript",
-      8
+      6
     ],
     [
       "TypeScript",
-      8
-    ],
-    [
-      "Swift",
-      3
+      6
     ],
     [
       "Other",
-      3
+      4
     ]
   ]
 }
