@@ -1,0 +1,33 @@
+{
+  "month": "2026-12",
+  "languages": [
+    [
+      "HTML",
+      28
+    ],
+    [
+      "TeX",
+      25
+    ],
+    [
+      "Python",
+      25
+    ],
+    [
+      "JavaScript",
+      8
+    ],
+    [
+      "TypeScript",
+      8
+    ],
+    [
+      "Swift",
+      3
+    ],
+    [
+      "Other",
+      3
+    ]
+  ]
+}

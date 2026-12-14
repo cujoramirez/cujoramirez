@@ -1,31 +1,14 @@
 import { execFileSync } from 'node:child_process'
-import { writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 
-const query = `query($cursor:String) {
+const query = `query {
   user(login:"cujoramirez") {
     contributionsCollection { contributionCalendar { weeks { contributionDays { date contributionCount } } } }
-    repositories(first:100, after:$cursor, ownerAffiliations:OWNER, privacy:PUBLIC, isFork:false) {
-      pageInfo { endCursor hasNextPage }
-      nodes { name languages(first:100) { totalSize edges { size node { name } } } }
-    }
   }
 }`
-let cursor, days
-const totals = new Map()
-do {
-  const args = ['api','graphql','-f','query='+query]
-  if (cursor) args.push('-f','cursor='+cursor)
-  const {data:{user}} = JSON.parse(execFileSync('gh',args,{encoding:'utf8'}))
-  days = user.contributionsCollection.contributionCalendar.weeks.flatMap(w=>w.contributionDays).slice(-365)
-  const {nodes,pageInfo} = user.repositories
-  for (const {name,languages} of nodes) {
-    if (name === 'cujoramirez') continue // Ignore the profile generator itself.
-    assert.equal(languages.totalSize,languages.edges.reduce((t,e)=>t+e.size,0))
-    for (const {node,size} of languages.edges) totals.set(node.name,(totals.get(node.name)||0)+size)
-  }
-  cursor = pageInfo.hasNextPage && pageInfo.endCursor
-} while (cursor)
+const {data:{user}} = JSON.parse(execFileSync('gh',['api','graphql','-f','query='+query],{encoding:'utf8'}))
+const days = user.contributionsCollection.contributionCalendar.weeks.flatMap(w=>w.contributionDays).slice(-365)
 
 assert.equal(days.length,365)
 const counts = days.map(d=>d.contributionCount)
@@ -37,11 +20,9 @@ for (const n of counts.slice(0,counts.at(-1) ? 365 : 364)) {
 }
 const weeks = Array.from({length:52},(_,i)=>sum(counts.slice(1+i*7,8+i*7)))
 const date = new Date(days.at(-1).date).toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'})
-const ranked = [...totals].sort((a,b)=>b[1]-a[1])
-const total = sum([...totals.values()])
-assert(total>0)
-const langs = ranked.slice(0,6)
-if (ranked.length>6) langs.push(['Other',sum(ranked.slice(6).map(l=>l[1]))])
+const {month,languages:langs} = JSON.parse(readFileSync('assets/languages.json','utf8'))
+assert.equal(sum(langs.map(([,v])=>v)),100)
+const snapshot = new Date(month+'-01').toLocaleDateString('en-GB',{timeZone:'UTC',month:'short',year:'numeric'})
 const colors=['#65e6f7','#4e9cff','#a69aff','#f9aa82','#67dfb7','#ed93ca','#93a6c3']
 const ink='#edf4ff', muted='#b4c5df'
 const escape = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
@@ -55,7 +36,7 @@ function render(mobile) {
   const chartW=mobile?w-2*p:424, x=mobile?p:498, y=mobile?309:42
   const svg=[`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity · 365 days through ${date}</title>
-<desc id="desc">${metrics.map(([v,k])=>k+' '+v).join(', ')}. Streaks in days. Public source by bytes: ${langs.map(([n,v])=>escape(n)+' '+(100*v/total).toFixed(1)+'%').join(', ')}.</desc>
+<desc id="desc">${metrics.map(([v,k])=>k+' '+v).join(', ')}. Streaks in days. Combined language shares by bytes: ${langs.map(([n,v])=>escape(n)+' '+v+'%').join(', ')}.</desc>
 <defs>
 <radialGradient id="bg" cx="0%" cy="0%" r="115%"><stop stop-color="#162c4b"/><stop offset="1" stop-color="#090f19"/></radialGradient>
 <linearGradient id="bars" x2="0" y2="1"><stop stop-color="#68ecfa"/><stop offset="1" stop-color="#3163d8"/></linearGradient>
@@ -81,13 +62,13 @@ function render(mobile) {
   svg.push(text(x,y,'Most used languages',mobile?19:23,ink,700))
   let offset=x
   langs.forEach(([name,size],i)=>{
-    const width=size/total*(w-p-x)
+    const width=size/100*(w-p-x)
     svg.push(rect(offset,y+20,width,10,colors[i]))
     offset+=width
     const row=y+58+i*(mobile?26:30)
-    svg.push(rect(x,row-10,10,10,colors[i],3),text(x+20,row,name,15),text(w-p,row,(size*100/total).toFixed(1)+'%',14,ink,500,'end','monospace'))
+    svg.push(rect(x,row-10,10,10,colors[i],3),text(x+20,row,name,15),text(w-p,row,size+'%',14,ink,500,'end','monospace'))
   })
-  svg.push(text(x,h-21,'Public repositories · by file size',13,muted),'</svg>')
+  svg.push(text(x,h-21,'Public + private · by size · '+snapshot,13,muted),'</svg>')
   writeFileSync('assets/activity'+(mobile?'-mobile':'')+'.svg',svg.join('\n')+'\n')
 }
 render(false)

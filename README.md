@@ -47,7 +47,7 @@ I study efficient vision models and build on-device AI tools for health and acce
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/activity-mobile.svg">
-  <img src="assets/activity.svg" width="100%" alt="GitHub contributions, active days and daily streaks over the last 365 days, with the most used languages by public repository size.">
+  <img src="assets/activity.svg" width="100%" alt="GitHub contributions, active days and daily streaks over the last 365 days, with the most used languages by combined public and private repository size.">
 </picture>
 
 <details>
@@ -55,7 +55,7 @@ I study efficient vision models and build on-device AI tools for health and acce
 
 I use GitHub’s contribution calendar for the past 365 days. A streak counts consecutive days with contributions. Today stays open until the day ends. Each bar represents one week, with the latest week on the right.
 
-Language shares count bytes in my public repositories, excluding forks and this profile. Jupyter notebooks include saved outputs. [View the calculation](scripts/profile.mjs).
+I calculate language shares locally across my public and private repositories, excluding forks and Jupyter notebooks. Only rounded percentages appear here. I group small shares under Other. The activity chart refreshes daily, and the language chart shows the month of its latest update. [View the calculation](scripts/languages.mjs).
 
 </details>
 
