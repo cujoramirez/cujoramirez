@@ -45,6 +45,20 @@ I study efficient vision models and build on-device AI tools for health and acce
 <img src="assets/stack/vercel.svg" alt="Vercel" height="34">
 </p>
 
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/activity-mobile.svg">
+  <img src="assets/activity.svg" width="100%" alt="GitHub contributions, active days and daily streaks over the last 365 days, with the most used languages by public repository size.">
+</picture>
+
+<details>
+<summary>How I count activity and languages</summary>
+
+I use GitHub’s contribution calendar for the past 365 days. A streak counts consecutive days with contributions. Today stays open until the day ends. Each bar represents one week, with the latest week on the right.
+
+Language shares count bytes in my public repositories, excluding forks and this profile. Jupyter notebooks include saved outputs. [View the calculation](scripts/profile.mjs).
+
+</details>
+
 ## Selected work
 
 **[dari. & MAVRAX](https://gadingap.com/#project-dari)**<br>I built MAVRAX to measure sidewalk width, curb height and ramp slope from iPhone captures. Our team uses those measurements to map wheelchair routes in Jakarta.
