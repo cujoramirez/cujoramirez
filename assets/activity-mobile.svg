@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="352" height="570" viewBox="0 0 352 570" role="img" aria-labelledby="title desc">
-<title id="title">GitHub activity · 365 days through 17 Dec 2026</title>
+<title id="title">GitHub activity · 365 days through 18 Dec 2026</title>
 <desc id="desc">Contributions 1,672, Active days 191, Current streak 0, Best streak 15. Streaks in days. Combined language shares by bytes: Jupyter Notebook 28%, HTML 20%, TeX 18%, Python 18%, JavaScript 6%, TypeScript 6%, Other 4%.</desc>
 <defs>
 <radialGradient id="bg" cx="0%" cy="0%" r="115%"><stop stop-color="#162c4b"/><stop offset="1" stop-color="#090f19"/></radialGradient>
@@ -9,7 +9,7 @@
 <rect x="1" y="1" width="350" height="568" rx="22" fill="url(#bg)" stroke="#334764"/>
 <rect x="1" y="1" width="350" height="568" rx="22" fill="url(#dots)"/>
 <text x="20" y="39" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#edf4ff">GitHub · 365 days</text>
-<text x="332" y="38" font-family="monospace" font-size="13" font-weight="500" text-anchor="end" fill="#b4c5df">17 Dec 2026</text>
+<text x="332" y="38" font-family="monospace" font-size="13" font-weight="500" text-anchor="end" fill="#b4c5df">18 Dec 2026</text>
 <text x="20" y="82" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#edf4ff">1,672</text>
 <text x="20" y="102" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#b4c5df">Contributions</text>
 <text x="182" y="82" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#edf4ff">191</text>
@@ -26,8 +26,8 @@
 <rect x="38" y="230" width="4" height="2" rx="2" fill="#384865"/>
 <rect x="44" y="230" width="4" height="2" rx="2" fill="#384865"/>
 <rect x="50" y="230" width="4" height="2" rx="2" fill="#384865"/>
-<rect x="56" y="216.66666666666666" width="4" height="15.333333333333334" rx="2" fill="url(#bars)"/>
-<rect x="62" y="229.33333333333334" width="4" height="2.6666666666666665" rx="2" fill="url(#bars)"/>
+<rect x="56" y="217.01910828025478" width="4" height="14.980891719745223" rx="2" fill="url(#bars)"/>
+<rect x="62" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
 <rect x="68" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
 <rect x="74" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
 <rect x="80" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
@@ -36,42 +36,42 @@
 <rect x="98" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
 <rect x="104" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
 <rect x="110" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
-<rect x="116" y="227.66666666666666" width="4" height="4.333333333333333" rx="2" fill="url(#bars)"/>
-<rect x="122" y="225.66666666666666" width="4" height="6.333333333333333" rx="2" fill="url(#bars)"/>
-<rect x="128" y="225.66666666666666" width="4" height="6.333333333333333" rx="2" fill="url(#bars)"/>
-<rect x="134" y="223" width="4" height="9" rx="2" fill="url(#bars)"/>
-<rect x="140" y="221.66666666666666" width="4" height="10.333333333333334" rx="2" fill="url(#bars)"/>
-<rect x="146" y="220" width="4" height="12" rx="2" fill="url(#bars)"/>
-<rect x="152" y="229.33333333333334" width="4" height="2.6666666666666665" rx="2" fill="url(#bars)"/>
-<rect x="158" y="203.33333333333334" width="4" height="28.666666666666668" rx="2" fill="url(#bars)"/>
-<rect x="164" y="218.33333333333334" width="4" height="13.666666666666666" rx="2" fill="url(#bars)"/>
-<rect x="170" y="218.66666666666666" width="4" height="13.333333333333334" rx="2" fill="url(#bars)"/>
-<rect x="176" y="222.66666666666666" width="4" height="9.333333333333334" rx="2" fill="url(#bars)"/>
-<rect x="182" y="225.33333333333334" width="4" height="6.666666666666667" rx="2" fill="url(#bars)"/>
-<rect x="188" y="229.66666666666666" width="4" height="2.3333333333333335" rx="2" fill="url(#bars)"/>
-<rect x="194" y="221.66666666666666" width="4" height="10.333333333333334" rx="2" fill="url(#bars)"/>
-<rect x="200" y="215.33333333333334" width="4" height="16.666666666666668" rx="2" fill="url(#bars)"/>
-<rect x="206" y="217.66666666666666" width="4" height="14.333333333333334" rx="2" fill="url(#bars)"/>
-<rect x="212" y="203.66666666666666" width="4" height="28.333333333333332" rx="2" fill="url(#bars)"/>
-<rect x="218" y="211" width="4" height="21" rx="2" fill="url(#bars)"/>
+<rect x="116" y="228.02547770700636" width="4" height="3.9745222929936306" rx="2" fill="url(#bars)"/>
+<rect x="122" y="226.19108280254778" width="4" height="5.808917197452229" rx="2" fill="url(#bars)"/>
+<rect x="128" y="224.96815286624204" width="4" height="7.031847133757962" rx="2" fill="url(#bars)"/>
+<rect x="134" y="223.74522292993632" width="4" height="8.254777070063694" rx="2" fill="url(#bars)"/>
+<rect x="140" y="223.13375796178343" width="4" height="8.86624203821656" rx="2" fill="url(#bars)"/>
+<rect x="146" y="221.60509554140128" width="4" height="10.394904458598726" rx="2" fill="url(#bars)"/>
+<rect x="152" y="227.10828025477707" width="4" height="4.89171974522293" rx="2" fill="url(#bars)"/>
+<rect x="158" y="206.9299363057325" width="4" height="25.070063694267517" rx="2" fill="url(#bars)"/>
+<rect x="164" y="220.68789808917197" width="4" height="11.312101910828025" rx="2" fill="url(#bars)"/>
+<rect x="170" y="219.77070063694268" width="4" height="12.229299363057326" rx="2" fill="url(#bars)"/>
+<rect x="176" y="221.9108280254777" width="4" height="10.089171974522293" rx="2" fill="url(#bars)"/>
+<rect x="182" y="227.4140127388535" width="4" height="4.585987261146497" rx="2" fill="url(#bars)"/>
+<rect x="188" y="229.85987261146497" width="4" height="2.140127388535032" rx="2" fill="url(#bars)"/>
+<rect x="194" y="221.60509554140128" width="4" height="10.394904458598726" rx="2" fill="url(#bars)"/>
+<rect x="200" y="217.63057324840764" width="4" height="14.369426751592357" rx="2" fill="url(#bars)"/>
+<rect x="206" y="217.01910828025478" width="4" height="14.980891719745223" rx="2" fill="url(#bars)"/>
+<rect x="212" y="207.84713375796179" width="4" height="24.15286624203822" rx="2" fill="url(#bars)"/>
+<rect x="218" y="209.6815286624204" width="4" height="22.318471337579616" rx="2" fill="url(#bars)"/>
 <rect x="224" y="184" width="4" height="48" rx="2" fill="url(#bars)"/>
-<rect x="230" y="209.66666666666666" width="4" height="22.333333333333332" rx="2" fill="url(#bars)"/>
-<rect x="236" y="208" width="4" height="24" rx="2" fill="url(#bars)"/>
-<rect x="242" y="221" width="4" height="11" rx="2" fill="url(#bars)"/>
-<rect x="248" y="220" width="4" height="12" rx="2" fill="url(#bars)"/>
-<rect x="254" y="228.66666666666666" width="4" height="3.3333333333333335" rx="2" fill="url(#bars)"/>
-<rect x="260" y="229" width="4" height="3" rx="2" fill="url(#bars)"/>
-<rect x="266" y="225" width="4" height="7" rx="2" fill="url(#bars)"/>
-<rect x="272" y="199" width="4" height="33" rx="2" fill="url(#bars)"/>
-<rect x="278" y="229.66666666666666" width="4" height="2.3333333333333335" rx="2" fill="url(#bars)"/>
+<rect x="230" y="217.01910828025478" width="4" height="14.980891719745223" rx="2" fill="url(#bars)"/>
+<rect x="236" y="211.515923566879" width="4" height="20.484076433121018" rx="2" fill="url(#bars)"/>
+<rect x="242" y="221.9108280254777" width="4" height="10.089171974522293" rx="2" fill="url(#bars)"/>
+<rect x="248" y="220.9936305732484" width="4" height="11.006369426751592" rx="2" fill="url(#bars)"/>
+<rect x="254" y="228.94267515923568" width="4" height="3.0573248407643314" rx="2" fill="url(#bars)"/>
+<rect x="260" y="229.2484076433121" width="4" height="2.751592356687898" rx="2" fill="url(#bars)"/>
+<rect x="266" y="221.60509554140128" width="4" height="10.394904458598726" rx="2" fill="url(#bars)"/>
+<rect x="272" y="205.0955414012739" width="4" height="26.904458598726116" rx="2" fill="url(#bars)"/>
+<rect x="278" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
 <rect x="284" y="230" width="4" height="2" rx="2" fill="url(#bars)"/>
-<rect x="290" y="197" width="4" height="35" rx="2" fill="url(#bars)"/>
-<rect x="296" y="195" width="4" height="37" rx="2" fill="url(#bars)"/>
-<rect x="302" y="210.66666666666666" width="4" height="21.333333333333332" rx="2" fill="url(#bars)"/>
-<rect x="308" y="198.33333333333334" width="4" height="33.666666666666664" rx="2" fill="url(#bars)"/>
-<rect x="314" y="225" width="4" height="7" rx="2" fill="url(#bars)"/>
-<rect x="320" y="225.66666666666666" width="4" height="6.333333333333333" rx="2" fill="url(#bars)"/>
-<rect x="326" y="222" width="4" height="10" rx="2" fill="url(#bars)"/>
+<rect x="290" y="199.8980891719745" width="4" height="32.10191082802548" rx="2" fill="url(#bars)"/>
+<rect x="296" y="195.61783439490446" width="4" height="36.382165605095544" rx="2" fill="url(#bars)"/>
+<rect x="302" y="214.2675159235669" width="4" height="17.73248407643312" rx="2" fill="url(#bars)"/>
+<rect x="308" y="202.64968152866243" width="4" height="29.35031847133758" rx="2" fill="url(#bars)"/>
+<rect x="314" y="225.5796178343949" width="4" height="6.420382165605096" rx="2" fill="url(#bars)"/>
+<rect x="320" y="226.19108280254778" width="4" height="5.808917197452229" rx="2" fill="url(#bars)"/>
+<rect x="326" y="222.828025477707" width="4" height="9.171974522292993" rx="2" fill="url(#bars)"/>
 <text x="20" y="255" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start" fill="#b4c5df">Weekly contributions</text>
 <text x="332" y="255" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="end" fill="#b4c5df">52 weeks</text>
 <rect x="20" y="276" width="312" height="1" rx="0" fill="#30405a"/>
